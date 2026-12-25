@@ -9,6 +9,8 @@ const baseUrl = 'https://parththaker.github.io'
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${baseUrl}/`, changeFrequency: 'monthly', priority: 1 },
+    { url: `${baseUrl}/expertise/`, changeFrequency: 'monthly', priority: 0.9 },
+    { url: `${baseUrl}/expertise/method/`, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/papers/`, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${baseUrl}/projects/`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${baseUrl}/blogs/`, changeFrequency: 'weekly', priority: 0.7 },

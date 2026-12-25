@@ -71,6 +71,11 @@ export default async function PaperPage({ params }: Props) {
               DOI
             </LinkBtn>
           )}
+          {m.patentId && (
+            <LinkBtn href={`https://patents.google.com/patent/${m.patentId}/en`} icon={<FileText className="h-4 w-4" />}>
+              Patent
+            </LinkBtn>
+          )}
           {m.codeUrl && (
             <LinkBtn href={m.codeUrl} icon={<Github className="h-4 w-4" />}>
               Code

@@ -5,6 +5,7 @@ import { SITE, SOCIALS } from '@/lib/site'
 const ICONS = { mail: Mail, github: Github, linkedin: Linkedin, x: Twitter }
 
 const COLUMNS = [
+  { href: '/expertise', label: 'Expertise' },
   { href: '/papers', label: 'Papers' },
   { href: '/projects', label: 'Projects' },
   { href: '/blogs', label: 'Writing' },

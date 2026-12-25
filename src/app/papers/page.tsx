@@ -78,6 +78,11 @@ export default function PapersPage() {
                         DOI
                       </PaperLink>
                     )}
+                    {m.patentId && (
+                      <PaperLink href={`https://patents.google.com/patent/${m.patentId}/en`} icon={<FileText className="h-3.5 w-3.5" />}>
+                        Patent
+                      </PaperLink>
+                    )}
                     {m.codeUrl && (
                       <PaperLink href={m.codeUrl} icon={<Github className="h-3.5 w-3.5" />}>
                         Code

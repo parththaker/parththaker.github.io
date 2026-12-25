@@ -36,6 +36,8 @@ export interface PaperMetadata extends BaseMetadata {
   authors: string
   arxivId?: string
   doi?: string
+  /** Patent publication number, e.g. "US20240427327A1". Links to Google Patents. */
+  patentId?: string
   venue?: string
   videoUrl?: string
   posterUrl?: string

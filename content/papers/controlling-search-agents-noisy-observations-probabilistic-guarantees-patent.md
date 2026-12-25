@@ -4,7 +4,7 @@ title: >-
   Probabilistic Guarantees
 authors: P Thaker (Mitsubishi Electric Research Laboratories)
 date: '2024-12-26'
-doi: US20240427327A1
+patentId: US20240427327A1
 venue: US Patent Application US20240427327A1
 tags:
   - Patents
